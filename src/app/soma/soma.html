@@ -1,0 +1,22 @@
+<div class="cardPrincipal">
+  <h2>Somar Números</h2>
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="numero1"
+      class="inpuPadrao"
+      type="number"
+      placeholder="Informe um número"
+    />
+    <input
+      [(ngModel)]="numero2"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe um número"
+    />
+  </div>
+  <button class="botaoPadrao" (click)="somar()">Somar</button>
+  <div *ngIf="resultado !== null" 
+    style="margin-top: 1rem; font-weight: bold">
+    Resultado: {{ resultado }}
+  </div>
+</div>
